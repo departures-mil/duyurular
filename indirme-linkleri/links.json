@@ -6,11 +6,11 @@
    "repo": "3d-maliyet-arsiv",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/3d-maliyet-arsiv/releases/download/v1.0.5/MaliyetArsiv3D-Setup-1.0.5.exe",
-     "file": "MaliyetArsiv3D-Setup-1.0.5.exe",
-     "version": "v1.0.5",
+     "url": "https://github.com/departures-mil/3d-maliyet-arsiv/releases/download/v1.1.0/MaliyetArsiv3D-Setup-1.1.0.exe",
+     "file": "MaliyetArsiv3D-Setup-1.1.0.exe",
+     "version": "v1.1.0",
      "mb": 2.8,
-     "date": "2026-11-25T19:45:16Z"
+     "date": "2026-11-28T18:35:45Z"
     }
    }
   },
@@ -41,11 +41,11 @@
    "repo": "baski-hesabi",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/baski-hesabi/releases/download/v1.14.1/BaskiHesabi-Setup-1.14.1.exe",
-     "file": "BaskiHesabi-Setup-1.14.1.exe",
-     "version": "v1.14.1",
+     "url": "https://github.com/departures-mil/baski-hesabi/releases/download/v1.15.0/BaskiHesabi-Setup-1.15.0.exe",
+     "file": "BaskiHesabi-Setup-1.15.0.exe",
+     "version": "v1.15.0",
      "mb": 2.7,
-     "date": "2026-11-24T21:25:22Z"
+     "date": "2026-11-28T18:33:31Z"
     }
    }
   },
@@ -125,11 +125,25 @@
    "repo": "falcon-ofis",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.73.0/FalconOfis-1.73.0-win-setup.exe",
-     "file": "FalconOfis-1.73.0-win-setup.exe",
-     "version": "v1.73.0",
-     "mb": 140.6,
-     "date": "2026-11-28T13:40:19Z"
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.80.0/FalconOfis-1.80.0-win-setup.exe",
+     "file": "FalconOfis-1.80.0-win-setup.exe",
+     "version": "v1.80.0",
+     "mb": 140.7,
+     "date": "2026-11-28T18:42:14Z"
+    }
+   }
+  },
+  {
+   "id": "kalite-teskilati",
+   "name": "kalite-teskilati",
+   "repo": "kalite-teskilati",
+   "links": {
+    "desktop": {
+     "url": "https://github.com/departures-mil/kalite-teskilati/releases/download/v1.0.0/KaliteTeskilati-1.0.0-win-setup.exe",
+     "file": "KaliteTeskilati-1.0.0-win-setup.exe",
+     "version": "v1.0.0",
+     "mb": 78.5,
+     "date": "2026-11-28T15:44:16Z"
     }
    }
   },
@@ -202,18 +216,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.34/OfisGunlugu-1.0.34-android.apk",
-     "file": "OfisGunlugu-1.0.34-android.apk",
-     "version": "v1.0.34",
-     "mb": 17.6,
-     "date": "2026-11-28T12:30:00Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.35/OfisGunlugu-1.0.35-android.apk",
+     "file": "OfisGunlugu-1.0.35-android.apk",
+     "version": "v1.0.35",
+     "mb": 17.7,
+     "date": "2026-11-28T15:03:20Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.34/OfisGunlugu-1.0.34-win-setup.exe",
-     "file": "OfisGunlugu-1.0.34-win-setup.exe",
-     "version": "v1.0.34",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.35/OfisGunlugu-1.0.35-win-setup.exe",
+     "file": "OfisGunlugu-1.0.35-win-setup.exe",
+     "version": "v1.0.35",
      "mb": 123.5,
-     "date": "2026-11-28T12:30:00Z"
+     "date": "2026-11-28T15:03:20Z"
     }
    }
   },
@@ -244,11 +258,11 @@
    "repo": "pixhawk-log-analiz",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.21/PixhawkLogAnaliz_Setup_1.1.21.exe",
-     "file": "PixhawkLogAnaliz_Setup_1.1.21.exe",
-     "version": "v1.1.21",
+     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.23/PixhawkLogAnaliz_Setup_1.1.23.exe",
+     "file": "PixhawkLogAnaliz_Setup_1.1.23.exe",
+     "version": "v1.1.23",
      "mb": 180.8,
-     "date": "2026-11-28T13:37:32Z"
+     "date": "2026-11-28T17:58:30Z"
     }
    }
   },
@@ -258,11 +272,11 @@
    "repo": "sinav-hazirlama",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.11.1/SinavHazirlama-1.11.1-win-setup.exe",
-     "file": "SinavHazirlama-1.11.1-win-setup.exe",
-     "version": "v1.11.1",
+     "url": "https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.11.2/SinavHazirlama-1.11.2-win-setup.exe",
+     "file": "SinavHazirlama-1.11.2-win-setup.exe",
+     "version": "v1.11.2",
      "mb": 102.4,
-     "date": "2026-11-28T12:07:47Z"
+     "date": "2026-11-28T18:55:44Z"
     }
    }
   },
@@ -281,5 +295,5 @@
    }
   }
  ],
- "updated": "2026-11-28T13:51:11Z"
+ "updated": "2026-11-28T21:30:25Z"
 }
