@@ -41,11 +41,11 @@
    "repo": "atolye-cikis-raporu",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/atolye-cikis-raporu/releases/download/v1.0.2/AtolyeCikisRaporu-1.0.2-win-setup.exe",
-     "file": "AtolyeCikisRaporu-1.0.2-win-setup.exe",
-     "version": "v1.0.2",
+     "url": "https://github.com/departures-mil/atolye-cikis-raporu/releases/download/v1.0.3/AtolyeCikisRaporu-1.0.3-win-setup.exe",
+     "file": "AtolyeCikisRaporu-1.0.3-win-setup.exe",
+     "version": "v1.0.3",
      "mb": 81.8,
-     "date": "2026-11-29T15:29:26Z"
+     "date": "2026-11-30T03:39:33Z"
     }
    }
   },
@@ -209,11 +209,11 @@
    "repo": "levanten-arapca",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.1/LevantenArapca-1.0.1-win-setup.exe",
-     "file": "LevantenArapca-1.0.1-win-setup.exe",
-     "version": "v1.0.1",
+     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.2/LevantenArapca-1.0.2-win-setup.exe",
+     "file": "LevantenArapca-1.0.2-win-setup.exe",
+     "version": "v1.0.2",
      "mb": 78.7,
-     "date": "2026-11-29T22:02:32Z"
+     "date": "2026-11-30T03:57:39Z"
     }
    }
   },
@@ -293,11 +293,11 @@
    "repo": "pixhawk-log-analiz",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.24/PixhawkLogAnaliz_Setup_1.1.24.exe",
-     "file": "PixhawkLogAnaliz_Setup_1.1.24.exe",
-     "version": "v1.1.24",
+     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.26/PixhawkLogAnaliz_Setup_1.1.26.exe",
+     "file": "PixhawkLogAnaliz_Setup_1.1.26.exe",
+     "version": "v1.1.26",
      "mb": 181.1,
-     "date": "2026-11-29T18:40:43Z"
+     "date": "2026-11-30T04:23:03Z"
     }
    }
   },
@@ -330,5 +330,5 @@
    }
   }
  ],
- "updated": "2026-11-30T01:20:03Z"
+ "updated": "2026-11-30T10:13:26Z"
 }
