@@ -5,7 +5,7 @@
 Bütün programların en son masaüstü kurulum (setup) ve Android APK dosyaları.
 Bu sayfa her 15 dakikada bir GitHub'daki yeni sürümlere göre kendiliğinden yenilenir.
 
-Son yenileme: 2026-11-30T23:26:13Z (UTC)
+Son yenileme: 2026-12-04T08:14:35Z (UTC)
 
 | Program | Masaüstü (Windows kurulum) | Android (APK) |
 |---|---|---|
@@ -29,6 +29,7 @@ Son yenileme: 2026-11-30T23:26:13Z (UTC)
 | **Pixhawk Log Analiz** | [PixhawkLogAnaliz_Setup_1.1.29.exe](https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.29/PixhawkLogAnaliz_Setup_1.1.29.exe)<br><sub>v1.1.29 · 221.8 MB</sub> | — |
 | **Sınav Hazırlama** | [SinavHazirlama-1.11.4-win-setup.exe](https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.11.4/SinavHazirlama-1.11.4-win-setup.exe)<br><sub>v1.11.4 · 102.4 MB</sub> | — |
 | **TV Bakım** | — | [TV-Bakim-1.1.2-android.apk](https://github.com/departures-mil/duyurular/releases/download/v1.1.2/TV-Bakim-1.1.2-android.apk)<br><sub>v1.1.2 · 0.6 MB</sub> |
+| **uygulama-guncellemeleri** | [IhaMufredat-3.5.2-win-setup.exe](https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/iha-mufredat-v3.5.2/IhaMufredat-3.5.2-win-setup.exe)<br><sub>iha-mufredat-v3.5.2 · 117.3 MB</sub> | [OfisGunlugu-1.0.44-android.apk](https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.44/OfisGunlugu-1.0.44-android.apk)<br><sub>ofis-gunlugu-v1.0.44 · 17.7 MB</sub> |
 
 🌐 **İndirme sitesi:** https://departures-mil.github.io/duyurular/ (Türkçe · English · العربية)
 
