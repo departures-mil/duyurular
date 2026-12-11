@@ -69,18 +69,18 @@
    "repo": "bereket-defter",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.1/BereketDefter-1.22.1-android.apk",
-     "file": "BereketDefter-1.22.1-android.apk",
-     "version": "v1.22.1",
+     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.2/BereketDefter-1.22.2-android.apk",
+     "file": "BereketDefter-1.22.2-android.apk",
+     "version": "v1.22.2",
      "mb": 1.0,
-     "date": "2026-11-26T05:13:29Z"
+     "date": "2026-12-11T16:34:39Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.1/BereketDefter-1.22.1-win-setup.exe",
-     "file": "BereketDefter-1.22.1-win-setup.exe",
-     "version": "v1.22.1",
+     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.2/BereketDefter-1.22.2-win-setup.exe",
+     "file": "BereketDefter-1.22.2-win-setup.exe",
+     "version": "v1.22.2",
      "mb": 34.2,
-     "date": "2026-11-26T05:13:29Z"
+     "date": "2026-12-11T16:34:39Z"
     }
    }
   },
@@ -125,11 +125,11 @@
    "repo": "DesktopDuzenSabitleyici",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/DesktopDuzenSabitleyici/releases/download/v1.2.0/DesktopDuzenSabitleyici-Setup-1.2.0.exe",
-     "file": "DesktopDuzenSabitleyici-Setup-1.2.0.exe",
-     "version": "v1.2.0",
+     "url": "https://github.com/departures-mil/DesktopDuzenSabitleyici/releases/download/v1.2.1/DesktopDuzenSabitleyici-Setup-1.2.1.exe",
+     "file": "DesktopDuzenSabitleyici-Setup-1.2.1.exe",
+     "version": "v1.2.1",
      "mb": 57.5,
-     "date": "2026-11-25T20:17:23Z"
+     "date": "2026-12-11T14:04:39Z"
     }
    }
   },
@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://raw.githubusercontent.com/departures-mil/falcon-ofis/main/guncelleme/Falcon-Ofis-v1.89.3.apk",
-     "file": "Falcon-Ofis-v1.89.3.apk",
-     "version": "v1.89.3",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.5/Falcon-Ofis-v1.90.5.apk",
+     "file": "Falcon-Ofis-v1.90.5.apk",
+     "version": "v1.90.5",
      "mb": 16.9,
-     "date": null
+     "date": "2026-12-11T19:03:33Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.89.5/FalconOfis-1.89.5-win-setup.exe",
-     "file": "FalconOfis-1.89.5-win-setup.exe",
-     "version": "v1.89.5",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.5/FalconOfis-1.90.5-win-setup.exe",
+     "file": "FalconOfis-1.90.5-win-setup.exe",
+     "version": "v1.90.5",
      "mb": 140.7,
-     "date": "2026-12-10T21:37:27Z"
+     "date": "2026-12-11T19:03:33Z"
     }
    }
   },
@@ -209,11 +209,11 @@
    "repo": "levanten-arapca",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.6/LevantenArapca-1.0.6-win-setup.exe",
-     "file": "LevantenArapca-1.0.6-win-setup.exe",
-     "version": "v1.0.6",
+     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.7/LevantenArapca-1.0.7-win-setup.exe",
+     "file": "LevantenArapca-1.0.7-win-setup.exe",
+     "version": "v1.0.7",
      "mb": 78.7,
-     "date": "2026-11-30T15:44:19Z"
+     "date": "2026-12-11T16:32:27Z"
     }
    }
   },
@@ -251,18 +251,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.46/OfisGunlugu-1.0.46-android.apk",
-     "file": "OfisGunlugu-1.0.46-android.apk",
-     "version": "v1.0.46",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.48/OfisGunlugu-1.0.48-android.apk",
+     "file": "OfisGunlugu-1.0.48-android.apk",
+     "version": "v1.0.48",
      "mb": 17.8,
-     "date": "2026-12-10T21:18:55Z"
+     "date": "2026-12-11T07:40:49Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.46/OfisGunlugu-1.0.46-win-setup.exe",
-     "file": "OfisGunlugu-1.0.46-win-setup.exe",
-     "version": "v1.0.46",
-     "mb": 123.5,
-     "date": "2026-12-10T21:18:55Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.48/OfisGunlugu-1.0.48-win-setup.exe",
+     "file": "OfisGunlugu-1.0.48-win-setup.exe",
+     "version": "v1.0.48",
+     "mb": 123.6,
+     "date": "2026-12-11T07:40:49Z"
     }
    }
   },
@@ -272,18 +272,18 @@
    "repo": "organizer",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.4/Organizer-2.3.4-android.apk",
-     "file": "Organizer-2.3.4-android.apk",
-     "version": "v2.3.4",
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.5/Organizer-2.3.5-android.apk",
+     "file": "Organizer-2.3.5-android.apk",
+     "version": "v2.3.5",
      "mb": 0.9,
-     "date": "2026-12-10T21:49:34Z"
+     "date": "2026-12-11T08:57:35Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.4/Organizer-2.3.4-win-setup.exe",
-     "file": "Organizer-2.3.4-win-setup.exe",
-     "version": "v2.3.4",
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.5/Organizer-2.3.5-win-setup.exe",
+     "file": "Organizer-2.3.5-win-setup.exe",
+     "version": "v2.3.5",
      "mb": 38.3,
-     "date": "2026-12-10T21:49:34Z"
+     "date": "2026-12-11T08:57:35Z"
     }
    }
   },
@@ -293,11 +293,11 @@
    "repo": "pixhawk-log-analiz",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.30/PixhawkLogAnaliz_Setup_1.1.30.exe",
-     "file": "PixhawkLogAnaliz_Setup_1.1.30.exe",
-     "version": "v1.1.30",
+     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.32/PixhawkLogAnaliz_Setup_1.1.32.exe",
+     "file": "PixhawkLogAnaliz_Setup_1.1.32.exe",
+     "version": "v1.1.32",
      "mb": 222.3,
-     "date": "2026-12-10T22:04:32Z"
+     "date": "2026-12-11T08:40:32Z"
     }
    }
   },
@@ -335,21 +335,21 @@
    "repo": "uygulama-guncellemeleri",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-1.0.46-android.apk",
-     "file": "OfisGunlugu-1.0.46-android.apk",
-     "version": "ofis-gunlugu-v1.0.46",
-     "mb": 17.8,
-     "date": "2026-12-10T22:37:43Z"
+     "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.2/BereketDefter-1.22.2-android.apk",
+     "file": "BereketDefter-1.22.2-android.apk",
+     "version": "bereket-defter-v1.22.2",
+     "mb": 1.0,
+     "date": "2026-12-11T16:35:39Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/ofis-gunlugu-v1.0.46/OfisGunlugu-1.0.46-win-setup.exe",
-     "file": "OfisGunlugu-1.0.46-win-setup.exe",
-     "version": "ofis-gunlugu-v1.0.46",
-     "mb": 123.5,
-     "date": "2026-12-10T22:37:43Z"
+     "url": "https://github.com/departures-mil/uygulama-guncellemeleri/releases/download/bereket-defter-v1.22.2/BereketDefter-1.22.2-win-setup.exe",
+     "file": "BereketDefter-1.22.2-win-setup.exe",
+     "version": "bereket-defter-v1.22.2",
+     "mb": 34.2,
+     "date": "2026-12-11T16:35:39Z"
     }
    }
   }
  ],
- "updated": "2026-12-11T03:53:04Z"
+ "updated": "2026-12-11T20:26:17Z"
 }
