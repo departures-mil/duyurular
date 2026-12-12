@@ -18,7 +18,7 @@ ROOT = os.path.dirname(HERE)
 NAMES = {
     "falcon-ofis": "Falcon Ofis", "kitaplik": "Kitaplık", "mahzen": "Mahzen",
     "bereket-defter": "Bereket Defter", "organizer": "Organizer",
-    "aile-ajandasi": "Ajandam (Aile Ajandası)", "ofis-gunlugu": "Ofis Günlüğü",
+    "aile-ajandasi": "Ajandam", "ofis-gunlugu": "Ofis Günlüğü", "ofis-gunlugu-guncelleme": "Ofis Günlüğü",
     "sinav-hazirlama": "Sınav Hazırlama", "cv-maker": "CV Maker",
     "merkezi-servis": "Merkezi Servis", "baski-hesabi": "Baskı Hesabı",
     "comm-calc": "Comm-Calc", "kalori-hesaplayici": "Kalori Hesaplayıcı",
@@ -27,7 +27,7 @@ NAMES = {
     "3d-maliyet-arsiv": "3D Maliyet ve Arşiv",
 }
 # Program olmayan (içerik/altyapı) depolar: listede gösterilmez.
-SKIP = {"duyurular", "ortak-cekirdek", "iha-mufredat-kaynak", "ing-mufredat-guncelleme",
+SKIP = {"uygulama-guncellemeleri", "duyurular", "ortak-cekirdek", "iha-mufredat-kaynak", "ing-mufredat-guncelleme",
         "iha-mufredat-guncelleme", "falcon-ofis-bulut"}
 # Başka bir deponun içinde yaşayan programlar: (depo, klasör önü) -> ad
 SUBAPPS = {("duyurular", "tv-bakim/"): "TV Bakım"}
@@ -146,7 +146,8 @@ def main():
         links = dict(tree)
         links.update(rel)  # Releases öncelikli
         if links or name in NAMES:
-            apps.append({"id": name, "name": NAMES.get(name, name), "repo": name, "links": links})
+            app_id = "ofis-gunlugu" if name == "ofis-gunlugu-guncelleme" else name
+            apps.append({"id": app_id, "name": NAMES.get(name, name), "repo": name, "links": links})
     apps.sort(key=lambda a: a["name"].lower())
     try:
         import site_veri

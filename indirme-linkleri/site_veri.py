@@ -99,7 +99,7 @@ def yaz(apps, releases, tree, repos):
     out = []
     for a in apps:
         repo, aid = a["repo"], a["id"]
-        prefix = "" if aid == repo else aid + "/"
+        prefix = "" if aid == repo or repo == aid + "-guncelleme" else aid + "/"
         rels = [r for r in releases(repo) if not r.get("draft")]
         if prefix:  # alt program: yalnız kendi dosyalarını taşıyan sürümler
             key = a["name"].lower().replace(" ", "-").replace("ı", "i")
