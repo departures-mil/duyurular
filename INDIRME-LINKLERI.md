@@ -5,7 +5,7 @@
 Bütün programların en son masaüstü kurulum (setup) ve Android APK dosyaları.
 Bu sayfa her 15 dakikada bir GitHub'daki yeni sürümlere göre kendiliğinden yenilenir.
 
-Son yenileme: 2026-12-13T02:22:01Z (UTC)
+Son yenileme: 2026-12-14T06:38:18Z (UTC)
 
 | Program | Masaüstü (Windows kurulum) | Android (APK) |
 |---|---|---|
@@ -17,7 +17,7 @@ Son yenileme: 2026-12-13T02:22:01Z (UTC)
 | **Comm-Calc** | [CommCalc-1.13.3-win-setup.exe](https://github.com/departures-mil/comm-calc/releases/download/v1.13.3/CommCalc-1.13.3-win-setup.exe)<br><sub>v1.13.3 · 116.6 MB</sub> | [CommCalc-1.13.3-android.apk](https://github.com/departures-mil/comm-calc/releases/download/v1.13.3/CommCalc-1.13.3-android.apk)<br><sub>v1.13.3 · 0.8 MB</sub> |
 | **CV Maker** | [CV-Maker-Setup-2.2.0.exe](https://github.com/departures-mil/cv-maker/releases/download/v2.2.0/CV-Maker-Setup-2.2.0.exe)<br><sub>v2.2.0 · 103.4 MB</sub> | — |
 | **Desktop Düzen Sabitleyici** | [DesktopDuzenSabitleyici-Setup-1.2.1.exe](https://github.com/departures-mil/DesktopDuzenSabitleyici/releases/download/v1.2.1/DesktopDuzenSabitleyici-Setup-1.2.1.exe)<br><sub>v1.2.1 · 57.5 MB</sub> | — |
-| **Falcon Ofis** | [FalconOfis-1.90.16-win-setup.exe](https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.16/FalconOfis-1.90.16-win-setup.exe)<br><sub>v1.90.16 · 140.7 MB</sub> | [Falcon-Ofis-v1.90.16.apk](https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.16/Falcon-Ofis-v1.90.16.apk)<br><sub>v1.90.16 · 16.9 MB</sub> |
+| **Falcon Ofis** | [FalconOfis-1.90.17-win-setup.exe](https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.17/FalconOfis-1.90.17-win-setup.exe)<br><sub>v1.90.17 · 140.7 MB</sub> | [Falcon-Ofis-v1.90.17.apk](https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.17/Falcon-Ofis-v1.90.17.apk)<br><sub>v1.90.17 · 16.9 MB</sub> |
 | **kalite-teskilati** | [KaliteTeskilati-1.0.2-win-setup.exe](https://github.com/departures-mil/kalite-teskilati/releases/download/v1.0.2/KaliteTeskilati-1.0.2-win-setup.exe)<br><sub>v1.0.2 · 78.5 MB</sub> | — |
 | **Kalori Hesaplayıcı** | — | [KaloriHesaplayici-v1.1.3.apk](https://github.com/departures-mil/kalori-hesaplayici/releases/download/v1.1.3/KaloriHesaplayici-v1.1.3.apk)<br><sub>v1.1.3 · 106.8 MB</sub> |
 | **Kitaplık** | [Kitaplik-2.16.6-win-setup.exe](https://github.com/departures-mil/kitaplik/releases/download/v2.16.6/Kitaplik-2.16.6-win-setup.exe)<br><sub>v2.16.6 · 84.9 MB</sub> | [Kitaplik-2.16.6-android.apk](https://github.com/departures-mil/kitaplik/releases/download/v2.16.6/Kitaplik-2.16.6-android.apk)<br><sub>v2.16.6 · 7.9 MB</sub> |
