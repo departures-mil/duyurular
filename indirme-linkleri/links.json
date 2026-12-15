@@ -6,11 +6,11 @@
    "repo": "3d-maliyet-arsiv",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/3d-maliyet-arsiv/releases/download/v1.1.0/MaliyetArsiv3D-Setup-1.1.0.exe",
-     "file": "MaliyetArsiv3D-Setup-1.1.0.exe",
-     "version": "v1.1.0",
+     "url": "https://github.com/departures-mil/3d-maliyet-arsiv/releases/download/v1.1.1/MaliyetArsiv3D-Setup-1.1.1.exe",
+     "file": "MaliyetArsiv3D-Setup-1.1.1.exe",
+     "version": "v1.1.1",
      "mb": 2.8,
-     "date": "2026-11-28T18:35:45Z"
+     "date": "2026-12-15T20:24:09Z"
     }
    }
   },
@@ -20,18 +20,18 @@
    "repo": "aile-ajandasi",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.6/Ajandam-5.9.6-android.apk",
-     "file": "Ajandam-5.9.6-android.apk",
-     "version": "v5.9.6",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.7/Ajandam-5.9.7-android.apk",
+     "file": "Ajandam-5.9.7-android.apk",
+     "version": "v5.9.7",
      "mb": 6.4,
-     "date": "2026-12-12T09:03:38Z"
+     "date": "2026-12-15T20:24:49Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.6/Ajandam-5.9.6-win-setup.exe",
-     "file": "Ajandam-5.9.6-win-setup.exe",
-     "version": "v5.9.6",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.7/Ajandam-5.9.7-win-setup.exe",
+     "file": "Ajandam-5.9.7-win-setup.exe",
+     "version": "v5.9.7",
      "mb": 81.0,
-     "date": "2026-12-12T09:03:38Z"
+     "date": "2026-12-15T20:24:49Z"
     }
    }
   },
@@ -41,11 +41,11 @@
    "repo": "atolye-cikis-raporu",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/atolye-cikis-raporu/releases/download/v1.0.5/AtolyeCikisRaporu-1.0.5-win-setup.exe",
-     "file": "AtolyeCikisRaporu-1.0.5-win-setup.exe",
-     "version": "v1.0.5",
+     "url": "https://github.com/departures-mil/atolye-cikis-raporu/releases/download/v1.0.6/AtolyeCikisRaporu-1.0.6-win-setup.exe",
+     "file": "AtolyeCikisRaporu-1.0.6-win-setup.exe",
+     "version": "v1.0.6",
      "mb": 81.8,
-     "date": "2026-11-30T15:44:55Z"
+     "date": "2026-12-15T20:24:34Z"
     }
    }
   },
@@ -55,11 +55,11 @@
    "repo": "baski-hesabi",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/baski-hesabi/releases/download/v1.15.0/BaskiHesabi-Setup-1.15.0.exe",
-     "file": "BaskiHesabi-Setup-1.15.0.exe",
-     "version": "v1.15.0",
+     "url": "https://github.com/departures-mil/baski-hesabi/releases/download/v1.15.1/BaskiHesabi-Setup-1.15.1.exe",
+     "file": "BaskiHesabi-Setup-1.15.1.exe",
+     "version": "v1.15.1",
      "mb": 2.7,
-     "date": "2026-11-28T18:33:31Z"
+     "date": "2026-12-15T20:24:04Z"
     }
    }
   },
@@ -69,18 +69,18 @@
    "repo": "bereket-defter",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.2/BereketDefter-1.22.2-android.apk",
-     "file": "BereketDefter-1.22.2-android.apk",
-     "version": "v1.22.2",
+     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.3/BereketDefter-1.22.3-android.apk",
+     "file": "BereketDefter-1.22.3-android.apk",
+     "version": "v1.22.3",
      "mb": 1.0,
-     "date": "2026-12-11T16:34:39Z"
+     "date": "2026-12-15T20:27:32Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.2/BereketDefter-1.22.2-win-setup.exe",
-     "file": "BereketDefter-1.22.2-win-setup.exe",
-     "version": "v1.22.2",
+     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.3/BereketDefter-1.22.3-win-setup.exe",
+     "file": "BereketDefter-1.22.3-win-setup.exe",
+     "version": "v1.22.3",
      "mb": 34.2,
-     "date": "2026-12-11T16:34:39Z"
+     "date": "2026-12-15T20:27:32Z"
     }
    }
   },
@@ -90,18 +90,18 @@
    "repo": "comm-calc",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/comm-calc/releases/download/v1.13.3/CommCalc-1.13.3-android.apk",
-     "file": "CommCalc-1.13.3-android.apk",
-     "version": "v1.13.3",
+     "url": "https://github.com/departures-mil/comm-calc/releases/download/v1.13.4/CommCalc-1.13.4-android.apk",
+     "file": "CommCalc-1.13.4-android.apk",
+     "version": "v1.13.4",
      "mb": 0.8,
-     "date": "2026-12-12T10:17:40Z"
+     "date": "2026-12-15T20:25:57Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/comm-calc/releases/download/v1.13.3/CommCalc-1.13.3-win-setup.exe",
-     "file": "CommCalc-1.13.3-win-setup.exe",
-     "version": "v1.13.3",
+     "url": "https://github.com/departures-mil/comm-calc/releases/download/v1.13.4/CommCalc-1.13.4-win-setup.exe",
+     "file": "CommCalc-1.13.4-win-setup.exe",
+     "version": "v1.13.4",
      "mb": 116.6,
-     "date": "2026-12-12T10:17:40Z"
+     "date": "2026-12-15T20:25:57Z"
     }
    }
   },
@@ -111,11 +111,11 @@
    "repo": "cv-maker",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/cv-maker/releases/download/v2.2.0/CV-Maker-Setup-2.2.0.exe",
-     "file": "CV-Maker-Setup-2.2.0.exe",
-     "version": "v2.2.0",
+     "url": "https://github.com/departures-mil/cv-maker/releases/download/v2.2.1/CV-Maker-Setup-2.2.1.exe",
+     "file": "CV-Maker-Setup-2.2.1.exe",
+     "version": "v2.2.1",
      "mb": 103.4,
-     "date": "2026-11-25T20:34:36Z"
+     "date": "2026-12-15T20:27:49Z"
     }
    }
   },
@@ -125,11 +125,11 @@
    "repo": "DesktopDuzenSabitleyici",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/DesktopDuzenSabitleyici/releases/download/v1.2.1/DesktopDuzenSabitleyici-Setup-1.2.1.exe",
-     "file": "DesktopDuzenSabitleyici-Setup-1.2.1.exe",
-     "version": "v1.2.1",
+     "url": "https://github.com/departures-mil/DesktopDuzenSabitleyici/releases/download/v1.2.3/DesktopDuzenSabitleyici-Setup-1.2.3.exe",
+     "file": "DesktopDuzenSabitleyici-Setup-1.2.3.exe",
+     "version": "v1.2.3",
      "mb": 57.5,
-     "date": "2026-12-11T14:04:39Z"
+     "date": "2026-12-15T20:27:00Z"
     }
    }
   },
@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.23/Falcon-Ofis-v1.90.23.apk",
-     "file": "Falcon-Ofis-v1.90.23.apk",
-     "version": "v1.90.23",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.35/Falcon-Ofis-v1.90.35.apk",
+     "file": "Falcon-Ofis-v1.90.35.apk",
+     "version": "v1.90.35",
      "mb": 16.9,
-     "date": "2026-12-14T20:14:18Z"
+     "date": "2026-12-15T20:30:37Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.23/FalconOfis-1.90.23-win-setup.exe",
-     "file": "FalconOfis-1.90.23-win-setup.exe",
-     "version": "v1.90.23",
-     "mb": 140.7,
-     "date": "2026-12-14T20:14:18Z"
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.35/FalconOfis-1.90.35-win-setup.exe",
+     "file": "FalconOfis-1.90.35-win-setup.exe",
+     "version": "v1.90.35",
+     "mb": 140.8,
+     "date": "2026-12-15T20:30:37Z"
     }
    }
   },
@@ -160,11 +160,11 @@
    "repo": "kalite-teskilati",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/kalite-teskilati/releases/download/v1.0.2/KaliteTeskilati-1.0.2-win-setup.exe",
-     "file": "KaliteTeskilati-1.0.2-win-setup.exe",
-     "version": "v1.0.2",
+     "url": "https://github.com/departures-mil/kalite-teskilati/releases/download/v1.0.3/KaliteTeskilati-1.0.3-win-setup.exe",
+     "file": "KaliteTeskilati-1.0.3-win-setup.exe",
+     "version": "v1.0.3",
      "mb": 78.5,
-     "date": "2026-11-30T15:48:21Z"
+     "date": "2026-12-15T20:23:49Z"
     }
    }
   },
@@ -188,18 +188,18 @@
    "repo": "kitaplik",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.6/Kitaplik-2.16.6-android.apk",
-     "file": "Kitaplik-2.16.6-android.apk",
-     "version": "v2.16.6",
+     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.7/Kitaplik-2.16.7-android.apk",
+     "file": "Kitaplik-2.16.7-android.apk",
+     "version": "v2.16.7",
      "mb": 7.9,
-     "date": "2026-12-12T09:08:43Z"
+     "date": "2026-12-15T20:24:12Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.6/Kitaplik-2.16.6-win-setup.exe",
-     "file": "Kitaplik-2.16.6-win-setup.exe",
-     "version": "v2.16.6",
+     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.7/Kitaplik-2.16.7-win-setup.exe",
+     "file": "Kitaplik-2.16.7-win-setup.exe",
+     "version": "v2.16.7",
      "mb": 84.9,
-     "date": "2026-12-12T09:08:43Z"
+     "date": "2026-12-15T20:24:12Z"
     }
    }
   },
@@ -209,11 +209,11 @@
    "repo": "levanten-arapca",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.7/LevantenArapca-1.0.7-win-setup.exe",
-     "file": "LevantenArapca-1.0.7-win-setup.exe",
-     "version": "v1.0.7",
+     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.8/LevantenArapca-1.0.8-win-setup.exe",
+     "file": "LevantenArapca-1.0.8-win-setup.exe",
+     "version": "v1.0.8",
      "mb": 78.7,
-     "date": "2026-12-11T16:32:27Z"
+     "date": "2026-12-15T20:23:50Z"
     }
    }
   },
@@ -223,18 +223,18 @@
    "repo": "mahzen",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/mahzen/releases/download/v3.9.4/Mahzen-3.9.4-android.apk",
-     "file": "Mahzen-3.9.4-android.apk",
-     "version": "v3.9.4",
+     "url": "https://github.com/departures-mil/mahzen/releases/download/v3.9.5/Mahzen-3.9.5-android.apk",
+     "file": "Mahzen-3.9.5-android.apk",
+     "version": "v3.9.5",
      "mb": 0.3,
-     "date": "2026-12-12T10:22:25Z"
+     "date": "2026-12-15T20:24:39Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/mahzen/releases/download/v3.9.4/Mahzen-3.9.4-win-setup.exe",
-     "file": "Mahzen-3.9.4-win-setup.exe",
-     "version": "v3.9.4",
+     "url": "https://github.com/departures-mil/mahzen/releases/download/v3.9.5/Mahzen-3.9.5-win-setup.exe",
+     "file": "Mahzen-3.9.5-win-setup.exe",
+     "version": "v3.9.5",
      "mb": 3.3,
-     "date": "2026-12-12T10:22:25Z"
+     "date": "2026-12-15T20:24:39Z"
     }
    }
   },
@@ -244,11 +244,11 @@
    "repo": "merkezi-servis",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/merkezi-servis/releases/download/v1.3.0/MerkeziServis-1.3.0-win-setup.exe",
-     "file": "MerkeziServis-1.3.0-win-setup.exe",
-     "version": "v1.3.0",
+     "url": "https://github.com/departures-mil/merkezi-servis/releases/download/v1.3.1/MerkeziServis-1.3.1-win-setup.exe",
+     "file": "MerkeziServis-1.3.1-win-setup.exe",
+     "version": "v1.3.1",
      "mb": 78.9,
-     "date": "2026-11-26T06:56:31Z"
+     "date": "2026-12-15T20:29:28Z"
     }
    }
   },
@@ -279,18 +279,18 @@
    "repo": "organizer",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.5/Organizer-2.3.5-android.apk",
-     "file": "Organizer-2.3.5-android.apk",
-     "version": "v2.3.5",
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.6/Organizer-2.3.6-android.apk",
+     "file": "Organizer-2.3.6-android.apk",
+     "version": "v2.3.6",
      "mb": 0.9,
-     "date": "2026-12-11T08:57:35Z"
+     "date": "2026-12-15T20:28:36Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.5/Organizer-2.3.5-win-setup.exe",
-     "file": "Organizer-2.3.5-win-setup.exe",
-     "version": "v2.3.5",
-     "mb": 38.3,
-     "date": "2026-12-11T08:57:35Z"
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.6/Organizer-2.3.6-win-setup.exe",
+     "file": "Organizer-2.3.6-win-setup.exe",
+     "version": "v2.3.6",
+     "mb": 38.1,
+     "date": "2026-12-15T20:28:36Z"
     }
    }
   },
@@ -300,11 +300,11 @@
    "repo": "pixhawk-log-analiz",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.36/PixhawkLogAnaliz_Setup_1.1.36.exe",
-     "file": "PixhawkLogAnaliz_Setup_1.1.36.exe",
-     "version": "v1.1.36",
+     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.37/PixhawkLogAnaliz_Setup_1.1.37.exe",
+     "file": "PixhawkLogAnaliz_Setup_1.1.37.exe",
+     "version": "v1.1.37",
      "mb": 222.4,
-     "date": "2026-12-12T20:34:36Z"
+     "date": "2026-12-15T20:46:44Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-15T02:45:29Z"
+ "updated": "2026-12-15T22:13:50Z"
 }
