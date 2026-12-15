@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.17/Falcon-Ofis-v1.90.17.apk",
-     "file": "Falcon-Ofis-v1.90.17.apk",
-     "version": "v1.90.17",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.23/Falcon-Ofis-v1.90.23.apk",
+     "file": "Falcon-Ofis-v1.90.23.apk",
+     "version": "v1.90.23",
      "mb": 16.9,
-     "date": "2026-12-13T19:01:12Z"
+     "date": "2026-12-14T20:14:18Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.17/FalconOfis-1.90.17-win-setup.exe",
-     "file": "FalconOfis-1.90.17-win-setup.exe",
-     "version": "v1.90.17",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.23/FalconOfis-1.90.23-win-setup.exe",
+     "file": "FalconOfis-1.90.23-win-setup.exe",
+     "version": "v1.90.23",
      "mb": 140.7,
-     "date": "2026-12-13T19:01:12Z"
+     "date": "2026-12-14T20:14:18Z"
     }
    }
   },
@@ -258,18 +258,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.50/OfisGunlugu-1.0.50-android.apk",
-     "file": "OfisGunlugu-1.0.50-android.apk",
-     "version": "v1.0.50",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.2.6/OfisGunlugu-1.2.6-android.apk",
+     "file": "OfisGunlugu-1.2.6-android.apk",
+     "version": "v1.2.6",
      "mb": 17.8,
-     "date": "2026-12-12T17:02:42Z"
+     "date": "2026-12-14T16:19:57Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.0.50/OfisGunlugu-1.0.50-win-setup.exe",
-     "file": "OfisGunlugu-1.0.50-win-setup.exe",
-     "version": "v1.0.50",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.2.6/OfisGunlugu-1.2.6-win-setup.exe",
+     "file": "OfisGunlugu-1.2.6-win-setup.exe",
+     "version": "v1.2.6",
      "mb": 123.6,
-     "date": "2026-12-12T17:02:42Z"
+     "date": "2026-12-14T16:19:57Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-14T06:38:18Z"
+ "updated": "2026-12-15T02:45:29Z"
 }
