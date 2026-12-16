@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.35/Falcon-Ofis-v1.90.35.apk",
-     "file": "Falcon-Ofis-v1.90.35.apk",
-     "version": "v1.90.35",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.42/Falcon-Ofis-v1.90.42.apk",
+     "file": "Falcon-Ofis-v1.90.42.apk",
+     "version": "v1.90.42",
      "mb": 16.9,
-     "date": "2026-12-15T20:30:37Z"
+     "date": "2026-12-16T19:29:33Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.35/FalconOfis-1.90.35-win-setup.exe",
-     "file": "FalconOfis-1.90.35-win-setup.exe",
-     "version": "v1.90.35",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.42/FalconOfis-1.90.42-win-setup.exe",
+     "file": "FalconOfis-1.90.42-win-setup.exe",
+     "version": "v1.90.42",
      "mb": 140.8,
-     "date": "2026-12-15T20:30:37Z"
+     "date": "2026-12-16T19:29:33Z"
     }
    }
   },
@@ -209,11 +209,11 @@
    "repo": "levanten-arapca",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.8/LevantenArapca-1.0.8-win-setup.exe",
-     "file": "LevantenArapca-1.0.8-win-setup.exe",
-     "version": "v1.0.8",
+     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.10/LevantenArapca-1.0.10-win-setup.exe",
+     "file": "LevantenArapca-1.0.10-win-setup.exe",
+     "version": "v1.0.10",
      "mb": 78.7,
-     "date": "2026-12-15T20:23:50Z"
+     "date": "2026-12-16T14:23:01Z"
     }
    }
   },
@@ -258,18 +258,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.2.6/OfisGunlugu-1.2.6-android.apk",
-     "file": "OfisGunlugu-1.2.6-android.apk",
-     "version": "v1.2.6",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.3.0/OfisGunlugu-1.3.0-android.apk",
+     "file": "OfisGunlugu-1.3.0-android.apk",
+     "version": "v1.3.0",
      "mb": 17.8,
-     "date": "2026-12-14T16:19:57Z"
+     "date": "2026-12-16T17:27:33Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.2.6/OfisGunlugu-1.2.6-win-setup.exe",
-     "file": "OfisGunlugu-1.2.6-win-setup.exe",
-     "version": "v1.2.6",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.3.0/OfisGunlugu-1.3.0-win-setup.exe",
+     "file": "OfisGunlugu-1.3.0-win-setup.exe",
+     "version": "v1.3.0",
      "mb": 123.6,
-     "date": "2026-12-14T16:19:57Z"
+     "date": "2026-12-16T17:27:33Z"
     }
    }
   },
@@ -314,11 +314,11 @@
    "repo": "sinav-hazirlama",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.11.5/SinavHazirlama-1.11.5-win-setup.exe",
-     "file": "SinavHazirlama-1.11.5-win-setup.exe",
-     "version": "v1.11.5",
+     "url": "https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.12.0/SinavHazirlama-1.12.0-win-setup.exe",
+     "file": "SinavHazirlama-1.12.0-win-setup.exe",
+     "version": "v1.12.0",
      "mb": 102.4,
-     "date": "2026-12-10T21:45:01Z"
+     "date": "2026-12-16T14:29:24Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-15T22:13:50Z"
+ "updated": "2026-12-16T19:46:28Z"
 }
