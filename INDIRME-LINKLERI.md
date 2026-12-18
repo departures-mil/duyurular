@@ -5,12 +5,12 @@
 Bütün programların en son masaüstü kurulum (setup) ve Android APK dosyaları.
 Bu sayfa her 15 dakikada bir GitHub'daki yeni sürümlere göre kendiliğinden yenilenir.
 
-Son yenileme: 2026-12-17T22:57:11Z (UTC)
+Son yenileme: 2026-12-18T07:53:32Z (UTC)
 
 | Program | Masaüstü (Windows kurulum) | Android (APK) |
 |---|---|---|
 | **3D Maliyet ve Arşiv** | [MaliyetArsiv3D-Setup-1.1.1.exe](https://github.com/departures-mil/3d-maliyet-arsiv/releases/download/v1.1.1/MaliyetArsiv3D-Setup-1.1.1.exe)<br><sub>v1.1.1 · 2.8 MB</sub> | — |
-| **Ajandam** | [Ajandam-5.9.7-win-setup.exe](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.7/Ajandam-5.9.7-win-setup.exe)<br><sub>v5.9.7 · 81.0 MB</sub> | [Ajandam-5.9.7-android.apk](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.7/Ajandam-5.9.7-android.apk)<br><sub>v5.9.7 · 6.4 MB</sub> |
+| **Ajandam** | [Ajandam-5.9.9-win-setup.exe](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.9/Ajandam-5.9.9-win-setup.exe)<br><sub>v5.9.9 · 81.1 MB</sub> | [Ajandam-5.9.9-android.apk](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.9/Ajandam-5.9.9-android.apk)<br><sub>v5.9.9 · 6.4 MB</sub> |
 | **atolye-cikis-raporu** | [AtolyeCikisRaporu-1.0.6-win-setup.exe](https://github.com/departures-mil/atolye-cikis-raporu/releases/download/v1.0.6/AtolyeCikisRaporu-1.0.6-win-setup.exe)<br><sub>v1.0.6 · 81.8 MB</sub> | — |
 | **Baskı Hesabı** | [BaskiHesabi-Setup-1.15.1.exe](https://github.com/departures-mil/baski-hesabi/releases/download/v1.15.1/BaskiHesabi-Setup-1.15.1.exe)<br><sub>v1.15.1 · 2.7 MB</sub> | — |
 | **Bereket Defter** | [BereketDefter-1.22.3-win-setup.exe](https://github.com/departures-mil/bereket-defter/releases/download/v1.22.3/BereketDefter-1.22.3-win-setup.exe)<br><sub>v1.22.3 · 34.2 MB</sub> | [BereketDefter-1.22.3-android.apk](https://github.com/departures-mil/bereket-defter/releases/download/v1.22.3/BereketDefter-1.22.3-android.apk)<br><sub>v1.22.3 · 1.0 MB</sub> |

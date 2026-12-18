@@ -20,18 +20,18 @@
    "repo": "aile-ajandasi",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.7/Ajandam-5.9.7-android.apk",
-     "file": "Ajandam-5.9.7-android.apk",
-     "version": "v5.9.7",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.9/Ajandam-5.9.9-android.apk",
+     "file": "Ajandam-5.9.9-android.apk",
+     "version": "v5.9.9",
      "mb": 6.4,
-     "date": "2026-12-15T20:24:49Z"
+     "date": "2026-12-18T07:03:42Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.7/Ajandam-5.9.7-win-setup.exe",
-     "file": "Ajandam-5.9.7-win-setup.exe",
-     "version": "v5.9.7",
-     "mb": 81.0,
-     "date": "2026-12-15T20:24:49Z"
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.9/Ajandam-5.9.9-win-setup.exe",
+     "file": "Ajandam-5.9.9-win-setup.exe",
+     "version": "v5.9.9",
+     "mb": 81.1,
+     "date": "2026-12-18T07:03:42Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-17T22:57:11Z"
+ "updated": "2026-12-18T07:53:32Z"
 }
