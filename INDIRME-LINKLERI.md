@@ -5,7 +5,7 @@
 Bütün programların en son masaüstü kurulum (setup) ve Android APK dosyaları.
 Bu sayfa her 15 dakikada bir GitHub'daki yeni sürümlere göre kendiliğinden yenilenir.
 
-Son yenileme: 2026-12-20T14:51:48Z (UTC)
+Son yenileme: 2026-12-20T19:00:37Z (UTC)
 
 | Program | Masaüstü (Windows kurulum) | Android (APK) |
 |---|---|---|
@@ -26,7 +26,7 @@ Son yenileme: 2026-12-20T14:51:48Z (UTC)
 | **Merkezi Servis** | [MerkeziServis-1.3.1-win-setup.exe](https://github.com/departures-mil/merkezi-servis/releases/download/v1.3.1/MerkeziServis-1.3.1-win-setup.exe)<br><sub>v1.3.1 · 78.9 MB</sub> | — |
 | **Ofis Günlüğü** | [OfisGunlugu-1.3.6-win-setup.exe](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.3.6/OfisGunlugu-1.3.6-win-setup.exe)<br><sub>v1.3.6 · 123.6 MB</sub> | [OfisGunlugu-1.3.6-android.apk](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.3.6/OfisGunlugu-1.3.6-android.apk)<br><sub>v1.3.6 · 17.8 MB</sub> |
 | **Organizer** | [Organizer-2.3.6-win-setup.exe](https://github.com/departures-mil/organizer/releases/download/v2.3.6/Organizer-2.3.6-win-setup.exe)<br><sub>v2.3.6 · 38.1 MB</sub> | [Organizer-2.3.6-android.apk](https://github.com/departures-mil/organizer/releases/download/v2.3.6/Organizer-2.3.6-android.apk)<br><sub>v2.3.6 · 0.9 MB</sub> |
-| **Pixhawk Log Analiz** | [PixhawkLogAnaliz_Setup_1.1.38.exe](https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.38/PixhawkLogAnaliz_Setup_1.1.38.exe)<br><sub>v1.1.38 · 222.5 MB</sub> | — |
+| **Pixhawk Log Analiz** | [PixhawkLogAnaliz_Setup_1.1.41.exe](https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.41/PixhawkLogAnaliz_Setup_1.1.41.exe)<br><sub>v1.1.41 · 222.6 MB</sub> | — |
 | **Sınav Hazırlama** | [SinavHazirlama-1.12.0-win-setup.exe](https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.12.0/SinavHazirlama-1.12.0-win-setup.exe)<br><sub>v1.12.0 · 102.4 MB</sub> | — |
 | **TV Bakım** | — | [TV-Bakim-1.1.3-android.apk](https://github.com/departures-mil/duyurular/releases/download/v1.1.3/TV-Bakim-1.1.3-android.apk)<br><sub>v1.1.3 · 0.6 MB</sub> |
 

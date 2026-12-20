@@ -300,11 +300,11 @@
    "repo": "pixhawk-log-analiz",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.38/PixhawkLogAnaliz_Setup_1.1.38.exe",
-     "file": "PixhawkLogAnaliz_Setup_1.1.38.exe",
-     "version": "v1.1.38",
-     "mb": 222.5,
-     "date": "2026-12-20T10:57:51Z"
+     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.41/PixhawkLogAnaliz_Setup_1.1.41.exe",
+     "file": "PixhawkLogAnaliz_Setup_1.1.41.exe",
+     "version": "v1.1.41",
+     "mb": 222.6,
+     "date": "2026-12-20T17:13:47Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-20T14:51:48Z"
+ "updated": "2026-12-20T19:00:37Z"
 }
