@@ -283,5 +283,17 @@
       'tv.dpad': 'استخدم أزرار الاتجاه وموافق في جهاز التحكم. زر الرجوع يعيدك إلى الشاشة السابقة.'
     }
   };
+  Object.assign(g.TV_METIN.tr, {
+    'tv.summary.title': 'Son bakım özeti', 'tv.summary.cache': 'Uygulama önbelleği', 'tv.summary.scan': 'Dosya taraması',
+    'tv.summary.pending': 'Tamamlanmadı', 'tv.summary.freed': '{mb} boşaltıldı', 'tv.summary.found': '{n} dosya bulundu'
+  });
+  Object.assign(g.TV_METIN.en, {
+    'tv.summary.title': 'Last maintenance summary', 'tv.summary.cache': 'App cache', 'tv.summary.scan': 'File scan',
+    'tv.summary.pending': 'Not completed', 'tv.summary.freed': '{mb} freed', 'tv.summary.found': '{n} files found'
+  });
+  Object.assign(g.TV_METIN.ar, {
+    'tv.summary.title': 'ملخص آخر صيانة', 'tv.summary.cache': 'ذاكرة التطبيق المؤقتة', 'tv.summary.scan': 'فحص الملفات',
+    'tv.summary.pending': 'لم يكتمل', 'tv.summary.freed': 'تم تحرير {mb}', 'tv.summary.found': 'عُثر على {n} ملف'
+  });
   if (g.FC && g.FC.i18n) g.FC.i18n.add(g.TV_METIN);
 })(typeof globalThis !== 'undefined' ? globalThis : this);

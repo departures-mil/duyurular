@@ -9,7 +9,7 @@ const { sayfa } = pw ? require('../araclar/ekran.js') : {};
 const skip = !pw && 'playwright-core yok';
 
 test('arayüz: açılış bakımı, kumanda, çöp kutusu, köprü, taşıma', { skip }, async (t) => {
-  const browser = await pw.chromium.launch();
+  const browser = await pw.chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
   const errors = [];
   try {
     await t.test('açılış: kendi önbelleği + tarama, sonuç ve çöp kutusuna taşıma (büyük dosya hariç)', async () => {
@@ -17,6 +17,8 @@ test('arayüz: açılış bakımı, kumanda, çöp kutusu, köprü, taşıma', {
       const log = await page.evaluate(() => window.__tvLog.slice());
       assert.ok(log.includes('clearOwnCache') && log.includes('scan'), log.join());
       assert.ok(await page.isVisible('[data-k="h-move"]'));
+      assert.ok(await page.isVisible('text=Son bakım özeti'));
+      assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('fc.tv.maintenanceSummary')).scan), 'done');
       await page.click('[data-k="h-move"]');
       await page.waitForSelector('.modal-backdrop');
       await page.click('.modal-footer .btn.primary');

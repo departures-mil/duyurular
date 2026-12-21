@@ -117,6 +117,14 @@
   function refresh() { info(); render(true); }
 
   /* ---------- bakım ---------- */
+  function finishMaintenance() {
+    st.run = 'done';
+    if (!TVB) return;
+    S.set('tv.maintenanceSummary', {
+      time: Date.now(), cacheBytes: st.ownFreed,
+      scan: st.scan.state, found: st.scan.items.length
+    });
+  }
   function bakim(oto) {
     if (st.run === 'busy') return;
     st.run = 'busy'; render(true);
@@ -124,7 +132,7 @@
     info();
     S.set('tv.last', Date.now());
     if (TVB && st.info.storagePerm) scan(oto);
-    else { if (TVB) st.scan = { state: 'noperm', items: [], groups: [], sel: null, open: {} }; st.run = 'done'; render(true); }
+    else { if (TVB) st.scan = { state: 'noperm', items: [], groups: [], sel: null, open: {} }; finishMaintenance(); render(true); }
   }
   function scan(oto) {
     if (!TVB) return;
@@ -146,7 +154,7 @@
         if (c.count) { st.pendingAuto = true; TVB.trash(JSON.stringify(c.ids)); }
       }
     }
-    if (st.run === 'busy') st.run = 'done';
+    if (st.run === 'busy') finishMaintenance();
     render(true);
   };
   handlers.trashed = function (d) {
@@ -165,6 +173,18 @@
   };
 
   /* ---------- Genel bakış ---------- */
+  function maintenanceSummary() {
+    var summary = S.get('tv.maintenanceSummary', null);
+    var scanStatus = summary && summary.scan === 'done'
+      ? T('tv.summary.found', { n: B.num(summary.found, 0, L()) })
+      : summary && summary.scan === 'noperm' ? T('tv.run.noPerm') : T('tv.summary.pending');
+    var cacheStatus = summary ? T('tv.summary.freed', { mb: mb(summary.cacheBytes) }) : T('tv.summary.pending');
+    return card(T('tv.summary.title'), 'list', summary ? when(summary.time) : T('tv.run.never'), [
+      row([el('span.grow', { text: T('tv.summary.cache') + ' · ' + cacheStatus }),
+        btn('small', T('tv.summary.scan'), 'list', function () { go('clean'); }, { 'data-k': 'maintenance-scan' })]),
+      el('p.muted', { text: T('tv.summary.scan') + ' · ' + scanStatus })
+    ]);
+  }
   function home(c) {
     var i = st.info, last = S.get('tv.last', null), busy = st.run === 'busy' || st.scan.state === 'scanning';
     var hero = el('section.card.tv-hero');
@@ -177,6 +197,7 @@
     if (busy) { go_.disabled = true; go_.querySelector('svg').classList.add('fc-spin'); }
     hero.appendChild(go_);
     c.appendChild(hero);
+    if (TVB) c.appendChild(maintenanceSummary());
     // sonuç
     var s = st.scan;
     if (s.state === 'scanning') c.appendChild(notice('', T('tv.clean.scanning', { n: B.num(s.scanned, 0, L()), f: B.num(s.found, 0, L()) }))).setAttribute('data-scan-progress', '');
