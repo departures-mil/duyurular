@@ -1,5 +1,6 @@
 /* "Neler yeni" — her sürümde EN ÜSTE yeni kayıt (tr/en/ar), sonra: node araclar/surum.js X.Y.Z */
 window.TV_NEWS = [
+  {"v": "1.1.5", "tr": ["Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir."], "en": ["Choose to install or defer a new update at startup."], "ar": ["اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل."]},
   {"v": "1.1.4", "tr": ["Bakım tamamlandığında son bakımın sonuçlarını görüntüleyin."], "en": ["Review the results of the most recent maintenance session."], "ar": ["اعرض نتائج آخر جلسة صيانة بعد اكتمالها."]},
   { v: '1.1.3',
     'tr': ['Sağ üstteki Güncelle düğmesine bir kez dokunduğunuzda yeni sürüm kontrol edilir ve varsa indirme başlar.'],

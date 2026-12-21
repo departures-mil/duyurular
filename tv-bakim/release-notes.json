@@ -1,5 +1,5 @@
 {
- "tr": "Bakım tamamlandığında son bakımın sonuçlarını görüntüleyin.",
- "en": "Review the results of the most recent maintenance session.",
- "ar": "اعرض نتائج آخر جلسة صيانة بعد اكتمالها."
+ "tr": "Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir.",
+ "en": "Choose to install or defer a new update at startup.",
+ "ar": "اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل."
 }
