@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.72/Falcon-Ofis-v1.90.72.apk",
-     "file": "Falcon-Ofis-v1.90.72.apk",
-     "version": "v1.90.72",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.73/Falcon-Ofis-v1.90.73.apk",
+     "file": "Falcon-Ofis-v1.90.73.apk",
+     "version": "v1.90.73",
      "mb": 17.0,
-     "date": "2026-12-22T12:57:49Z"
+     "date": "2026-12-23T15:35:01Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.72/FalconOfis-1.90.72-win-setup.exe",
-     "file": "FalconOfis-1.90.72-win-setup.exe",
-     "version": "v1.90.72",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.73/FalconOfis-1.90.73-win-setup.exe",
+     "file": "FalconOfis-1.90.73-win-setup.exe",
+     "version": "v1.90.73",
      "mb": 140.8,
-     "date": "2026-12-22T12:57:49Z"
+     "date": "2026-12-23T15:35:01Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-22T18:18:47Z"
+ "updated": "2026-12-23T17:42:58Z"
 }
