@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.75/Falcon-Ofis-v1.90.75.apk",
-     "file": "Falcon-Ofis-v1.90.75.apk",
-     "version": "v1.90.75",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.78/Falcon-Ofis-v1.90.78.apk",
+     "file": "Falcon-Ofis-v1.90.78.apk",
+     "version": "v1.90.78",
      "mb": 17.0,
-     "date": "2026-12-24T18:33:18Z"
+     "date": "2026-12-25T19:54:41Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.75/FalconOfis-1.90.75-win-setup.exe",
-     "file": "FalconOfis-1.90.75-win-setup.exe",
-     "version": "v1.90.75",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.78/FalconOfis-1.90.78-win-setup.exe",
+     "file": "FalconOfis-1.90.78-win-setup.exe",
+     "version": "v1.90.78",
      "mb": 140.8,
-     "date": "2026-12-24T18:33:18Z"
+     "date": "2026-12-25T19:54:41Z"
     }
    }
   },
@@ -174,11 +174,11 @@
    "repo": "kalori-hesaplayici",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/kalori-hesaplayici/releases/download/v1.1.5/KaloriHesaplayici-v1.1.5.apk",
-     "file": "KaloriHesaplayici-v1.1.5.apk",
-     "version": "v1.1.5",
-     "mb": 106.9,
-     "date": "2026-12-21T15:11:53Z"
+     "url": "https://github.com/departures-mil/kalori-hesaplayici/releases/download/v1.1.6/KaloriHesaplayici-v1.1.6.apk",
+     "file": "KaloriHesaplayici-v1.1.6.apk",
+     "version": "v1.1.6",
+     "mb": 107.2,
+     "date": "2026-12-25T20:21:37Z"
     }
    }
   },
@@ -258,18 +258,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.2/OfisGunlugu-1.4.2-android.apk",
-     "file": "OfisGunlugu-1.4.2-android.apk",
-     "version": "v1.4.2",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.3/OfisGunlugu-1.4.3-android.apk",
+     "file": "OfisGunlugu-1.4.3-android.apk",
+     "version": "v1.4.3",
      "mb": 17.8,
-     "date": "2026-12-25T07:55:14Z"
+     "date": "2026-12-25T19:36:45Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.2/OfisGunlugu-1.4.2-win-setup.exe",
-     "file": "OfisGunlugu-1.4.2-win-setup.exe",
-     "version": "v1.4.2",
-     "mb": 123.5,
-     "date": "2026-12-25T07:55:14Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.3/OfisGunlugu-1.4.3-win-setup.exe",
+     "file": "OfisGunlugu-1.4.3-win-setup.exe",
+     "version": "v1.4.3",
+     "mb": 123.6,
+     "date": "2026-12-25T19:36:45Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-25T08:31:50Z"
+ "updated": "2026-12-25T21:12:42Z"
 }
