@@ -258,18 +258,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.0/OfisGunlugu-1.4.0-android.apk",
-     "file": "OfisGunlugu-1.4.0-android.apk",
-     "version": "v1.4.0",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.1/OfisGunlugu-1.4.1-android.apk",
+     "file": "OfisGunlugu-1.4.1-android.apk",
+     "version": "v1.4.1",
      "mb": 17.8,
-     "date": "2026-12-21T20:40:00Z"
+     "date": "2026-12-24T21:46:50Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.0/OfisGunlugu-1.4.0-win-setup.exe",
-     "file": "OfisGunlugu-1.4.0-win-setup.exe",
-     "version": "v1.4.0",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.1/OfisGunlugu-1.4.1-win-setup.exe",
+     "file": "OfisGunlugu-1.4.1-win-setup.exe",
+     "version": "v1.4.1",
      "mb": 123.6,
-     "date": "2026-12-21T20:40:00Z"
+     "date": "2026-12-24T21:46:50Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-24T21:36:12Z"
+ "updated": "2026-12-25T01:50:29Z"
 }

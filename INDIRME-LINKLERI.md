@@ -5,7 +5,7 @@
 Bütün programların en son masaüstü kurulum (setup) ve Android APK dosyaları.
 Bu sayfa her 15 dakikada bir GitHub'daki yeni sürümlere göre kendiliğinden yenilenir.
 
-Son yenileme: 2026-12-24T21:36:12Z (UTC)
+Son yenileme: 2026-12-25T01:50:29Z (UTC)
 
 | Program | Masaüstü (Windows kurulum) | Android (APK) |
 |---|---|---|
@@ -24,7 +24,7 @@ Son yenileme: 2026-12-24T21:36:12Z (UTC)
 | **levanten-arapca** | [LevantenArapca-1.0.13-win-setup.exe](https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.13/LevantenArapca-1.0.13-win-setup.exe)<br><sub>v1.0.13 · 78.7 MB</sub> | — |
 | **Mahzen** | [Mahzen-3.9.8-win-setup.exe](https://github.com/departures-mil/mahzen/releases/download/v3.9.8/Mahzen-3.9.8-win-setup.exe)<br><sub>v3.9.8 · 3.3 MB</sub> | [Mahzen-3.9.8-android.apk](https://github.com/departures-mil/mahzen/releases/download/v3.9.8/Mahzen-3.9.8-android.apk)<br><sub>v3.9.8 · 0.3 MB</sub> |
 | **Merkezi Servis** | [MerkeziServis-1.3.4-win-setup.exe](https://github.com/departures-mil/merkezi-servis/releases/download/v1.3.4/MerkeziServis-1.3.4-win-setup.exe)<br><sub>v1.3.4 · 78.9 MB</sub> | — |
-| **Ofis Günlüğü** | [OfisGunlugu-1.4.0-win-setup.exe](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.0/OfisGunlugu-1.4.0-win-setup.exe)<br><sub>v1.4.0 · 123.6 MB</sub> | [OfisGunlugu-1.4.0-android.apk](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.0/OfisGunlugu-1.4.0-android.apk)<br><sub>v1.4.0 · 17.8 MB</sub> |
+| **Ofis Günlüğü** | [OfisGunlugu-1.4.1-win-setup.exe](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.1/OfisGunlugu-1.4.1-win-setup.exe)<br><sub>v1.4.1 · 123.6 MB</sub> | [OfisGunlugu-1.4.1-android.apk](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.1/OfisGunlugu-1.4.1-android.apk)<br><sub>v1.4.1 · 17.8 MB</sub> |
 | **Organizer** | [Organizer-2.3.8-win-setup.exe](https://github.com/departures-mil/organizer/releases/download/v2.3.8/Organizer-2.3.8-win-setup.exe)<br><sub>v2.3.8 · 38.1 MB</sub> | [Organizer-2.3.8-android.apk](https://github.com/departures-mil/organizer/releases/download/v2.3.8/Organizer-2.3.8-android.apk)<br><sub>v2.3.8 · 0.9 MB</sub> |
 | **Pixhawk Log Analiz** | [PixhawkLogAnaliz_Setup_1.1.42.exe](https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.42/PixhawkLogAnaliz_Setup_1.1.42.exe)<br><sub>v1.1.42 · 222.5 MB</sub> | — |
 | **Sınav Hazırlama** | [SinavHazirlama-1.12.2-win-setup.exe](https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.12.2/SinavHazirlama-1.12.2-win-setup.exe)<br><sub>v1.12.2 · 102.4 MB</sub> | — |
