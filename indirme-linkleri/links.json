@@ -20,18 +20,18 @@
    "repo": "aile-ajandasi",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.12/Ajandam-5.9.12-android.apk",
-     "file": "Ajandam-5.9.12-android.apk",
-     "version": "v5.9.12",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.13/Ajandam-5.9.13-android.apk",
+     "file": "Ajandam-5.9.13-android.apk",
+     "version": "v5.9.13",
      "mb": 6.4,
-     "date": "2026-12-21T15:00:49Z"
+     "date": "2026-12-26T11:05:18Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.12/Ajandam-5.9.12-win-setup.exe",
-     "file": "Ajandam-5.9.12-win-setup.exe",
-     "version": "v5.9.12",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.13/Ajandam-5.9.13-win-setup.exe",
+     "file": "Ajandam-5.9.13-win-setup.exe",
+     "version": "v5.9.13",
      "mb": 81.1,
-     "date": "2026-12-21T15:00:49Z"
+     "date": "2026-12-26T11:05:18Z"
     }
    }
   },
@@ -279,18 +279,18 @@
    "repo": "organizer",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.8/Organizer-2.3.8-android.apk",
-     "file": "Organizer-2.3.8-android.apk",
-     "version": "v2.3.8",
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.9/Organizer-2.3.9-android.apk",
+     "file": "Organizer-2.3.9-android.apk",
+     "version": "v2.3.9",
      "mb": 0.9,
-     "date": "2026-12-21T15:03:55Z"
+     "date": "2026-12-26T11:06:54Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.8/Organizer-2.3.8-win-setup.exe",
-     "file": "Organizer-2.3.8-win-setup.exe",
-     "version": "v2.3.8",
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.9/Organizer-2.3.9-win-setup.exe",
+     "file": "Organizer-2.3.9-win-setup.exe",
+     "version": "v2.3.9",
      "mb": 38.1,
-     "date": "2026-12-21T15:03:55Z"
+     "date": "2026-12-26T11:06:54Z"
     }
    }
   },
@@ -300,11 +300,11 @@
    "repo": "pixhawk-log-analiz",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.42/PixhawkLogAnaliz_Setup_1.1.42.exe",
-     "file": "PixhawkLogAnaliz_Setup_1.1.42.exe",
-     "version": "v1.1.42",
-     "mb": 222.5,
-     "date": "2026-12-21T15:39:29Z"
+     "url": "https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.43/PixhawkLogAnaliz_Setup_1.1.43.exe",
+     "file": "PixhawkLogAnaliz_Setup_1.1.43.exe",
+     "version": "v1.1.43",
+     "mb": 223.3,
+     "date": "2026-12-26T11:22:53Z"
     }
    }
   },
@@ -314,11 +314,11 @@
    "repo": "sinav-hazirlama",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.12.2/SinavHazirlama-1.12.2-win-setup.exe",
-     "file": "SinavHazirlama-1.12.2-win-setup.exe",
-     "version": "v1.12.2",
+     "url": "https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.13.0/SinavHazirlama-1.13.0-win-setup.exe",
+     "file": "SinavHazirlama-1.13.0-win-setup.exe",
+     "version": "v1.13.0",
      "mb": 102.4,
-     "date": "2026-12-21T15:16:48Z"
+     "date": "2026-12-26T11:08:39Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-25T21:12:42Z"
+ "updated": "2026-12-26T14:22:12Z"
 }

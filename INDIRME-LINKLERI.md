@@ -5,12 +5,12 @@
 Bütün programların en son masaüstü kurulum (setup) ve Android APK dosyaları.
 Bu sayfa her 15 dakikada bir GitHub'daki yeni sürümlere göre kendiliğinden yenilenir.
 
-Son yenileme: 2026-12-25T21:12:42Z (UTC)
+Son yenileme: 2026-12-26T14:22:12Z (UTC)
 
 | Program | Masaüstü (Windows kurulum) | Android (APK) |
 |---|---|---|
 | **3D Maliyet ve Arşiv** | [MaliyetArsiv3D-Setup-1.1.4.exe](https://github.com/departures-mil/3d-maliyet-arsiv/releases/download/v1.1.4/MaliyetArsiv3D-Setup-1.1.4.exe)<br><sub>v1.1.4 · 2.8 MB</sub> | — |
-| **Ajandam** | [Ajandam-5.9.12-win-setup.exe](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.12/Ajandam-5.9.12-win-setup.exe)<br><sub>v5.9.12 · 81.1 MB</sub> | [Ajandam-5.9.12-android.apk](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.12/Ajandam-5.9.12-android.apk)<br><sub>v5.9.12 · 6.4 MB</sub> |
+| **Ajandam** | [Ajandam-5.9.13-win-setup.exe](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.13/Ajandam-5.9.13-win-setup.exe)<br><sub>v5.9.13 · 81.1 MB</sub> | [Ajandam-5.9.13-android.apk](https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.13/Ajandam-5.9.13-android.apk)<br><sub>v5.9.13 · 6.4 MB</sub> |
 | **atolye-cikis-raporu** | [AtolyeCikisRaporu-1.0.9-win-setup.exe](https://github.com/departures-mil/atolye-cikis-raporu/releases/download/v1.0.9/AtolyeCikisRaporu-1.0.9-win-setup.exe)<br><sub>v1.0.9 · 81.8 MB</sub> | — |
 | **Baskı Hesabı** | [BaskiHesabi-Setup-1.15.4.exe](https://github.com/departures-mil/baski-hesabi/releases/download/v1.15.4/BaskiHesabi-Setup-1.15.4.exe)<br><sub>v1.15.4 · 2.7 MB</sub> | — |
 | **Bereket Defter** | [BereketDefter-1.22.5-win-setup.exe](https://github.com/departures-mil/bereket-defter/releases/download/v1.22.5/BereketDefter-1.22.5-win-setup.exe)<br><sub>v1.22.5 · 34.2 MB</sub> | [BereketDefter-1.22.5-android.apk](https://github.com/departures-mil/bereket-defter/releases/download/v1.22.5/BereketDefter-1.22.5-android.apk)<br><sub>v1.22.5 · 1.0 MB</sub> |
@@ -25,9 +25,9 @@ Son yenileme: 2026-12-25T21:12:42Z (UTC)
 | **Mahzen** | [Mahzen-3.9.8-win-setup.exe](https://github.com/departures-mil/mahzen/releases/download/v3.9.8/Mahzen-3.9.8-win-setup.exe)<br><sub>v3.9.8 · 3.3 MB</sub> | [Mahzen-3.9.8-android.apk](https://github.com/departures-mil/mahzen/releases/download/v3.9.8/Mahzen-3.9.8-android.apk)<br><sub>v3.9.8 · 0.3 MB</sub> |
 | **Merkezi Servis** | [MerkeziServis-1.3.4-win-setup.exe](https://github.com/departures-mil/merkezi-servis/releases/download/v1.3.4/MerkeziServis-1.3.4-win-setup.exe)<br><sub>v1.3.4 · 78.9 MB</sub> | — |
 | **Ofis Günlüğü** | [OfisGunlugu-1.4.3-win-setup.exe](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.3/OfisGunlugu-1.4.3-win-setup.exe)<br><sub>v1.4.3 · 123.6 MB</sub> | [OfisGunlugu-1.4.3-android.apk](https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.3/OfisGunlugu-1.4.3-android.apk)<br><sub>v1.4.3 · 17.8 MB</sub> |
-| **Organizer** | [Organizer-2.3.8-win-setup.exe](https://github.com/departures-mil/organizer/releases/download/v2.3.8/Organizer-2.3.8-win-setup.exe)<br><sub>v2.3.8 · 38.1 MB</sub> | [Organizer-2.3.8-android.apk](https://github.com/departures-mil/organizer/releases/download/v2.3.8/Organizer-2.3.8-android.apk)<br><sub>v2.3.8 · 0.9 MB</sub> |
-| **Pixhawk Log Analiz** | [PixhawkLogAnaliz_Setup_1.1.42.exe](https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.42/PixhawkLogAnaliz_Setup_1.1.42.exe)<br><sub>v1.1.42 · 222.5 MB</sub> | — |
-| **Sınav Hazırlama** | [SinavHazirlama-1.12.2-win-setup.exe](https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.12.2/SinavHazirlama-1.12.2-win-setup.exe)<br><sub>v1.12.2 · 102.4 MB</sub> | — |
+| **Organizer** | [Organizer-2.3.9-win-setup.exe](https://github.com/departures-mil/organizer/releases/download/v2.3.9/Organizer-2.3.9-win-setup.exe)<br><sub>v2.3.9 · 38.1 MB</sub> | [Organizer-2.3.9-android.apk](https://github.com/departures-mil/organizer/releases/download/v2.3.9/Organizer-2.3.9-android.apk)<br><sub>v2.3.9 · 0.9 MB</sub> |
+| **Pixhawk Log Analiz** | [PixhawkLogAnaliz_Setup_1.1.43.exe](https://github.com/departures-mil/pixhawk-log-analiz/releases/download/v1.1.43/PixhawkLogAnaliz_Setup_1.1.43.exe)<br><sub>v1.1.43 · 223.3 MB</sub> | — |
+| **Sınav Hazırlama** | [SinavHazirlama-1.13.0-win-setup.exe](https://github.com/departures-mil/sinav-hazirlama/releases/download/v1.13.0/SinavHazirlama-1.13.0-win-setup.exe)<br><sub>v1.13.0 · 102.4 MB</sub> | — |
 | **TV Bakım** | — | [TV-Bakim-1.1.5-android.apk](https://github.com/departures-mil/duyurular/releases/download/v1.1.5/TV-Bakim-1.1.5-android.apk)<br><sub>v1.1.5 · 0.6 MB</sub> |
 
 🌐 **İndirme sitesi:** https://departures-mil.github.io/duyurular/ (Türkçe · English · العربية)
