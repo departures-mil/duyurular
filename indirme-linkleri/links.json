@@ -139,18 +139,18 @@
    "repo": "falcon-ofis",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.78/Falcon-Ofis-v1.90.78.apk",
-     "file": "Falcon-Ofis-v1.90.78.apk",
-     "version": "v1.90.78",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.79/Falcon-Ofis-v1.90.79.apk",
+     "file": "Falcon-Ofis-v1.90.79.apk",
+     "version": "v1.90.79",
      "mb": 17.0,
-     "date": "2026-12-25T19:54:41Z"
+     "date": "2026-12-27T13:43:20Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.78/FalconOfis-1.90.78-win-setup.exe",
-     "file": "FalconOfis-1.90.78-win-setup.exe",
-     "version": "v1.90.78",
+     "url": "https://github.com/departures-mil/falcon-ofis/releases/download/v1.90.79/FalconOfis-1.90.79-win-setup.exe",
+     "file": "FalconOfis-1.90.79-win-setup.exe",
+     "version": "v1.90.79",
      "mb": 140.8,
-     "date": "2026-12-25T19:54:41Z"
+     "date": "2026-12-27T13:43:20Z"
     }
    }
   },
@@ -258,18 +258,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.3/OfisGunlugu-1.4.3-android.apk",
-     "file": "OfisGunlugu-1.4.3-android.apk",
-     "version": "v1.4.3",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.7/OfisGunlugu-1.4.7-android.apk",
+     "file": "OfisGunlugu-1.4.7-android.apk",
+     "version": "v1.4.7",
      "mb": 17.8,
-     "date": "2026-12-25T19:36:45Z"
+     "date": "2026-12-27T09:13:39Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.3/OfisGunlugu-1.4.3-win-setup.exe",
-     "file": "OfisGunlugu-1.4.3-win-setup.exe",
-     "version": "v1.4.3",
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.4.7/OfisGunlugu-1.4.7-win-setup.exe",
+     "file": "OfisGunlugu-1.4.7-win-setup.exe",
+     "version": "v1.4.7",
      "mb": 123.6,
-     "date": "2026-12-25T19:36:45Z"
+     "date": "2026-12-27T09:13:39Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-26T14:22:12Z"
+ "updated": "2026-12-27T15:19:35Z"
 }
