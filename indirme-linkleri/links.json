@@ -20,18 +20,18 @@
    "repo": "aile-ajandasi",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.18/Ajandam-5.9.18-android.apk",
-     "file": "Ajandam-5.9.18-android.apk",
-     "version": "v5.9.18",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.24/Ajandam-5.9.24-android.apk",
+     "file": "Ajandam-5.9.24-android.apk",
+     "version": "v5.9.24",
      "mb": 6.4,
-     "date": "2026-12-31T10:02:38Z"
+     "date": "2026-12-31T13:03:57Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.18/Ajandam-5.9.18-win-setup.exe",
-     "file": "Ajandam-5.9.18-win-setup.exe",
-     "version": "v5.9.18",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.24/Ajandam-5.9.24-win-setup.exe",
+     "file": "Ajandam-5.9.24-win-setup.exe",
+     "version": "v5.9.24",
      "mb": 81.1,
-     "date": "2026-12-31T10:02:38Z"
+     "date": "2026-12-31T13:03:57Z"
     }
    }
   },
@@ -69,18 +69,18 @@
    "repo": "bereket-defter",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.8/BereketDefter-1.22.8-android.apk",
-     "file": "BereketDefter-1.22.8-android.apk",
-     "version": "v1.22.8",
+     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.10/BereketDefter-1.22.10-android.apk",
+     "file": "BereketDefter-1.22.10-android.apk",
+     "version": "v1.22.10",
      "mb": 1.0,
-     "date": "2026-12-31T10:02:26Z"
+     "date": "2026-12-31T11:17:31Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.8/BereketDefter-1.22.8-win-setup.exe",
-     "file": "BereketDefter-1.22.8-win-setup.exe",
-     "version": "v1.22.8",
-     "mb": 34.2,
-     "date": "2026-12-31T10:02:26Z"
+     "url": "https://github.com/departures-mil/bereket-defter/releases/download/v1.22.10/BereketDefter-1.22.10-win-setup.exe",
+     "file": "BereketDefter-1.22.10-win-setup.exe",
+     "version": "v1.22.10",
+     "mb": 34.3,
+     "date": "2026-12-31T11:17:31Z"
     }
    }
   },
@@ -111,11 +111,11 @@
    "repo": "cv-maker",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/cv-maker/releases/download/v2.2.4/CV-Maker-Setup-2.2.4.exe",
-     "file": "CV-Maker-Setup-2.2.4.exe",
-     "version": "v2.2.4",
-     "mb": 103.4,
-     "date": "2026-12-21T15:31:49Z"
+     "url": "https://github.com/departures-mil/cv-maker/releases/download/v2.2.7/CV-Maker-Setup-2.2.7.exe",
+     "file": "CV-Maker-Setup-2.2.7.exe",
+     "version": "v2.2.7",
+     "mb": 103.5,
+     "date": "2026-12-31T12:32:01Z"
     }
    }
   },
@@ -188,18 +188,18 @@
    "repo": "kitaplik",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.12/Kitaplik-2.16.12-android.apk",
-     "file": "Kitaplik-2.16.12-android.apk",
-     "version": "v2.16.12",
+     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.17/Kitaplik-2.16.17-android.apk",
+     "file": "Kitaplik-2.16.17-android.apk",
+     "version": "v2.16.17",
      "mb": 7.9,
-     "date": "2026-12-31T10:05:29Z"
+     "date": "2026-12-31T11:15:41Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.12/Kitaplik-2.16.12-win-setup.exe",
-     "file": "Kitaplik-2.16.12-win-setup.exe",
-     "version": "v2.16.12",
+     "url": "https://github.com/departures-mil/kitaplik/releases/download/v2.16.17/Kitaplik-2.16.17-win-setup.exe",
+     "file": "Kitaplik-2.16.17-win-setup.exe",
+     "version": "v2.16.17",
      "mb": 84.9,
-     "date": "2026-12-31T10:05:29Z"
+     "date": "2026-12-31T11:15:41Z"
     }
    }
   },
@@ -209,11 +209,11 @@
    "repo": "levanten-arapca",
    "links": {
     "desktop": {
-     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.13/LevantenArapca-1.0.13-win-setup.exe",
-     "file": "LevantenArapca-1.0.13-win-setup.exe",
-     "version": "v1.0.13",
+     "url": "https://github.com/departures-mil/levanten-arapca/releases/download/v1.0.16/LevantenArapca-1.0.16-win-setup.exe",
+     "file": "LevantenArapca-1.0.16-win-setup.exe",
+     "version": "v1.0.16",
      "mb": 78.7,
-     "date": "2026-12-21T15:21:04Z"
+     "date": "2026-12-31T12:29:51Z"
     }
    }
   },
@@ -258,18 +258,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.9/OfisGunlugu-1.5.9-android.apk",
-     "file": "OfisGunlugu-1.5.9-android.apk",
-     "version": "v1.5.9",
-     "mb": 17.8,
-     "date": "2026-12-31T09:45:40Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.24/OfisGunlugu-1.5.24-android.apk",
+     "file": "OfisGunlugu-1.5.24-android.apk",
+     "version": "v1.5.24",
+     "mb": 18.4,
+     "date": "2026-12-31T17:13:18Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.9/OfisGunlugu-1.5.9-win-setup.exe",
-     "file": "OfisGunlugu-1.5.9-win-setup.exe",
-     "version": "v1.5.9",
-     "mb": 123.6,
-     "date": "2026-12-31T09:45:40Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.24/OfisGunlugu-1.5.24-win-setup.exe",
+     "file": "OfisGunlugu-1.5.24-win-setup.exe",
+     "version": "v1.5.24",
+     "mb": 124.2,
+     "date": "2026-12-31T17:13:18Z"
     }
    }
   },
@@ -279,18 +279,18 @@
    "repo": "organizer",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.10/Organizer-2.3.10-android.apk",
-     "file": "Organizer-2.3.10-android.apk",
-     "version": "v2.3.10",
-     "mb": 0.9,
-     "date": "2026-12-30T13:30:19Z"
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.18/Organizer-2.3.18-android.apk",
+     "file": "Organizer-2.3.18-android.apk",
+     "version": "v2.3.18",
+     "mb": 1.0,
+     "date": "2026-12-31T12:43:36Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.10/Organizer-2.3.10-win-setup.exe",
-     "file": "Organizer-2.3.10-win-setup.exe",
-     "version": "v2.3.10",
-     "mb": 38.2,
-     "date": "2026-12-30T13:30:19Z"
+     "url": "https://github.com/departures-mil/organizer/releases/download/v2.3.18/Organizer-2.3.18-win-setup.exe",
+     "file": "Organizer-2.3.18-win-setup.exe",
+     "version": "v2.3.18",
+     "mb": 38.3,
+     "date": "2026-12-31T12:43:36Z"
     }
    }
   },
@@ -337,5 +337,5 @@
    }
   }
  ],
- "updated": "2026-12-31T10:08:09Z"
+ "updated": "2026-12-31T17:53:20Z"
 }
