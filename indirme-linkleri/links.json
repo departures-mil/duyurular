@@ -20,18 +20,18 @@
    "repo": "aile-ajandasi",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.25/Ajandam-5.9.25-android.apk",
-     "file": "Ajandam-5.9.25-android.apk",
-     "version": "v5.9.25",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.26/Ajandam-5.9.26-android.apk",
+     "file": "Ajandam-5.9.26-android.apk",
+     "version": "v5.9.26",
      "mb": 6.4,
-     "date": "2027-01-01T16:00:30Z"
+     "date": "2027-01-02T09:21:37Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.25/Ajandam-5.9.25-win-setup.exe",
-     "file": "Ajandam-5.9.25-win-setup.exe",
-     "version": "v5.9.25",
+     "url": "https://github.com/departures-mil/aile-ajandasi/releases/download/v5.9.26/Ajandam-5.9.26-win-setup.exe",
+     "file": "Ajandam-5.9.26-win-setup.exe",
+     "version": "v5.9.26",
      "mb": 81.1,
-     "date": "2027-01-01T16:00:30Z"
+     "date": "2027-01-02T09:21:37Z"
     }
    }
   },
@@ -279,18 +279,18 @@
    "repo": "ofis-gunlugu-guncelleme",
    "links": {
     "apk": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.40/OfisGunlugu-1.5.40-android.apk",
-     "file": "OfisGunlugu-1.5.40-android.apk",
-     "version": "v1.5.40",
-     "mb": 18.5,
-     "date": "2027-01-01T21:29:31Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.43/OfisGunlugu-1.5.43-android.apk",
+     "file": "OfisGunlugu-1.5.43-android.apk",
+     "version": "v1.5.43",
+     "mb": 18.6,
+     "date": "2027-01-02T11:38:27Z"
     },
     "desktop": {
-     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.40/OfisGunlugu-1.5.40-win-setup.exe",
-     "file": "OfisGunlugu-1.5.40-win-setup.exe",
-     "version": "v1.5.40",
-     "mb": 124.1,
-     "date": "2027-01-01T21:29:31Z"
+     "url": "https://github.com/departures-mil/ofis-gunlugu-guncelleme/releases/download/v1.5.43/OfisGunlugu-1.5.43-win-setup.exe",
+     "file": "OfisGunlugu-1.5.43-win-setup.exe",
+     "version": "v1.5.43",
+     "mb": 124.2,
+     "date": "2027-01-02T11:38:27Z"
     }
    }
   },
@@ -330,6 +330,27 @@
    }
   },
   {
+   "id": "qwen-hesap-makinesi",
+   "name": "qwen-hesap-makinesi",
+   "repo": "qwen-hesap-makinesi",
+   "links": {
+    "desktop": {
+     "url": "https://github.com/departures-mil/qwen-hesap-makinesi/releases/download/v1.0.1/HesapMakinesi-Setup.exe",
+     "file": "HesapMakinesi-Setup.exe",
+     "version": "v1.0.1",
+     "mb": 2.1,
+     "date": "2027-01-02T10:14:28Z"
+    },
+    "apk": {
+     "url": "https://github.com/departures-mil/qwen-hesap-makinesi/releases/download/v1.0.1/HesapMakinesi.apk",
+     "file": "HesapMakinesi.apk",
+     "version": "v1.0.1",
+     "mb": 0.1,
+     "date": "2027-01-02T10:14:28Z"
+    }
+   }
+  },
+  {
    "id": "sinav-hazirlama",
    "name": "Sınav Hazırlama",
    "repo": "sinav-hazirlama",
@@ -358,5 +379,5 @@
    }
   }
  ],
- "updated": "2027-01-02T01:03:15Z"
+ "updated": "2027-01-02T14:51:02Z"
 }
